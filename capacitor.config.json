@@ -1,0 +1,9 @@
+{
+  "appId": "com.aria.companion",
+  "appName": "Aria",
+  "webDir": "dist",
+  "server": { "androidScheme": "https" },
+  "plugins": {
+    "FirebaseAuthentication": { "skipNativeAuth": true, "providers": ["google.com"] }
+  }
+}
